@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/config.php'; json_response(["success"=>true,"status"=>"running","message"=>"Bus Reservation API Running"]); ?>

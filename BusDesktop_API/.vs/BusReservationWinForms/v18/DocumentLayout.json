@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\xampp\\htdocs\\bus_api_connected_FINAL\\BusDesktop_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{43F10DA1-F8F2-4C8B-89C3-53F88A8AF2B6}|BusReservationWinForms.csproj|c:\\xampp\\htdocs\\bus_api_connected_final\\busdesktop_api\\tripscontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43F10DA1-F8F2-4C8B-89C3-53F88A8AF2B6}|BusReservationWinForms.csproj|solutionrelative:tripscontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43F10DA1-F8F2-4C8B-89C3-53F88A8AF2B6}|BusReservationWinForms.csproj|c:\\xampp\\htdocs\\bus_api_connected_final\\busdesktop_api\\theme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43F10DA1-F8F2-4C8B-89C3-53F88A8AF2B6}|BusReservationWinForms.csproj|solutionrelative:theme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43F10DA1-F8F2-4C8B-89C3-53F88A8AF2B6}|BusReservationWinForms.csproj|c:\\xampp\\htdocs\\bus_api_connected_final\\busdesktop_api\\reservationscontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43F10DA1-F8F2-4C8B-89C3-53F88A8AF2B6}|BusReservationWinForms.csproj|solutionrelative:reservationscontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43F10DA1-F8F2-4C8B-89C3-53F88A8AF2B6}|BusReservationWinForms.csproj|c:\\xampp\\htdocs\\bus_api_connected_final\\busdesktop_api\\routescontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43F10DA1-F8F2-4C8B-89C3-53F88A8AF2B6}|BusReservationWinForms.csproj|solutionrelative:routescontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43F10DA1-F8F2-4C8B-89C3-53F88A8AF2B6}|BusReservationWinForms.csproj|c:\\xampp\\htdocs\\bus_api_connected_final\\busdesktop_api\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43F10DA1-F8F2-4C8B-89C3-53F88A8AF2B6}|BusReservationWinForms.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43F10DA1-F8F2-4C8B-89C3-53F88A8AF2B6}|BusReservationWinForms.csproj|c:\\xampp\\htdocs\\bus_api_connected_final\\busdesktop_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43F10DA1-F8F2-4C8B-89C3-53F88A8AF2B6}|BusReservationWinForms.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43F10DA1-F8F2-4C8B-89C3-53F88A8AF2B6}|BusReservationWinForms.csproj|c:\\xampp\\htdocs\\bus_api_connected_final\\busdesktop_api\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43F10DA1-F8F2-4C8B-89C3-53F88A8AF2B6}|BusReservationWinForms.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43F10DA1-F8F2-4C8B-89C3-53F88A8AF2B6}|BusReservationWinForms.csproj|c:\\xampp\\htdocs\\bus_api_connected_final\\busdesktop_api\\dashboardcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43F10DA1-F8F2-4C8B-89C3-53F88A8AF2B6}|BusReservationWinForms.csproj|solutionrelative:dashboardcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43F10DA1-F8F2-4C8B-89C3-53F88A8AF2B6}|BusReservationWinForms.csproj|c:\\xampp\\htdocs\\bus_api_connected_final\\busdesktop_api\\busescontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43F10DA1-F8F2-4C8B-89C3-53F88A8AF2B6}|BusReservationWinForms.csproj|solutionrelative:busescontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43F10DA1-F8F2-4C8B-89C3-53F88A8AF2B6}|BusReservationWinForms.csproj|c:\\xampp\\htdocs\\bus_api_connected_final\\busdesktop_api\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43F10DA1-F8F2-4C8B-89C3-53F88A8AF2B6}|BusReservationWinForms.csproj|solutionrelative:apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TripsControl.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\bus_api_connected_FINAL\\BusDesktop_API\\TripsControl.cs",
+              "RelativeDocumentMoniker": "TripsControl.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\bus_api_connected_FINAL\\BusDesktop_API\\TripsControl.cs",
+              "RelativeToolTip": "TripsControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T13:19:58.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Theme.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\bus_api_connected_FINAL\\BusDesktop_API\\Theme.cs",
+              "RelativeDocumentMoniker": "Theme.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\bus_api_connected_FINAL\\BusDesktop_API\\Theme.cs",
+              "RelativeToolTip": "Theme.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T13:19:50.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReservationsControl.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\bus_api_connected_FINAL\\BusDesktop_API\\ReservationsControl.cs",
+              "RelativeDocumentMoniker": "ReservationsControl.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\bus_api_connected_FINAL\\BusDesktop_API\\ReservationsControl.cs",
+              "RelativeToolTip": "ReservationsControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T13:19:49.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RoutesControl.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\bus_api_connected_FINAL\\BusDesktop_API\\RoutesControl.cs",
+              "RelativeDocumentMoniker": "RoutesControl.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\bus_api_connected_FINAL\\BusDesktop_API\\RoutesControl.cs",
+              "RelativeToolTip": "RoutesControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T13:19:48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\bus_api_connected_FINAL\\BusDesktop_API\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\bus_api_connected_FINAL\\BusDesktop_API\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T13:19:46.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\bus_api_connected_FINAL\\BusDesktop_API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\bus_api_connected_FINAL\\BusDesktop_API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T13:19:45.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\bus_api_connected_FINAL\\BusDesktop_API\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\bus_api_connected_FINAL\\BusDesktop_API\\LoginForm.cs",
+              "RelativeToolTip": "LoginForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T13:19:44.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DashboardControl.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\bus_api_connected_FINAL\\BusDesktop_API\\DashboardControl.cs",
+              "RelativeDocumentMoniker": "DashboardControl.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\bus_api_connected_FINAL\\BusDesktop_API\\DashboardControl.cs",
+              "RelativeToolTip": "DashboardControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T13:19:42.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BusesControl.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\bus_api_connected_FINAL\\BusDesktop_API\\BusesControl.cs",
+              "RelativeDocumentMoniker": "BusesControl.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\bus_api_connected_FINAL\\BusDesktop_API\\BusesControl.cs",
+              "RelativeToolTip": "BusesControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T13:19:41.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApiClient.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\bus_api_connected_FINAL\\BusDesktop_API\\ApiClient.cs",
+              "RelativeDocumentMoniker": "ApiClient.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\bus_api_connected_FINAL\\BusDesktop_API\\ApiClient.cs",
+              "RelativeToolTip": "ApiClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T13:19:29.048Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
